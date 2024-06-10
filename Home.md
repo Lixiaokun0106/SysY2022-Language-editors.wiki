@@ -10,9 +10,9 @@ SysY2022是C语言的一个子集，最初是为“全国大学生系统能力�
 
 # 开发人员
 * Lixiaokun0106
-* Roxanne Wayne
-* BabyGirl
-* 成大大
+* RoxanneKimmich
+* wangchongai
+* cx8688688
 
 # 示例代码
 
