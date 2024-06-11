@@ -9,10 +9,10 @@ SysY2022是C语言的一个子集，最初是为“全国大学生系统能力�
 本项目基于LSP和ANTLR4实现，使用Typescript编写，最终产品为VSCode插件，用户可以通过拓展市场直接安装使用。关于该项目的详细介绍见文档1-6，欢迎在此基础上进行二次开发。
 
 # 开发人员
-* Lixiaokun0106  （写bug的天才）
-* RoxanneKimmich （debug的天才）
-* wangchongai    （写文案的天才）
-* cx8688688      （修电脑的天才）
+* Lixiaokun0106  （写bug的天才，哦不，其实是最有实力的天才）
+* RoxanneKimmich （debug的天才，de着de着发现还是写bug好玩）
+* wangchongai    （写文案的天才，1天完成所有报告排版的战神）
+* cx8688688      （修电脑的天才，有请这位选手开始你的表演）
 
 # 示例代码
 
